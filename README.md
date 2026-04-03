@@ -5,25 +5,22 @@
 
 # 项目介绍<a name="ZH-CN_TOPIC_0000002535416437"></a>
 
-1.1 概述
+**概述**
 
 网络安全智能数据分析领域是典型的计算密集型场景，随着对5G流量解析还原的算力需求增长以及国产化政策落地，在运营商、泛政府、安平等领域，鲲鹏可参与空间增长迅猛。
 鲲鹏BoostKit智能数据分析使能套件（以下简称鲲鹏BoostKit智能数据分析）优化数据处理流程，提升计算并行度，充分发挥鲲鹏系列处理器的并发能力，给客户提供更高的数据分析业务性能，支持鲲鹏服务器与业界其他架构服务器混合部署，保护客户已有投资，不捆绑客户的服务器架构选择。
 
+**架构图**
 
-1.2 架构图
-
-
-![](figures/image.png)
-
-1.3 社区主页
+<div align="center">
+  <img src="figures/image.png" width="80%">
+</div>
+ 
+**社区主页**
 
 [鲲鹏社区-鲲鹏BoostKit智能数据分析场景](https://www.hikunpeng.com/document/detail/zh/kunpengddk/overview/index.html)
 
 # 特性介绍<a name="ZH-CN_TOPIC_0000002535536613"></a>
-
-
-**表 1** 
 
 <a name="table19342832113412"></a>
 <table><thead align="left"><tr id="row23424320348"><th class="cellrowborder" valign="top" width="12.861286128612862%" id="mcps1.2.4.1.1"><p id="p103431532193412"><a name="p103431532193412"></a><a name="p103431532193412"></a>特性大类</p>
@@ -41,7 +38,7 @@
 <td class="cellrowborder" valign="top" width="70.24702470247026%" headers="mcps1.2.4.1.3 "><p id="p84991173516"><a name="p84991173516"></a><a name="p84991173516"></a>Suricata是OISF（Open Information Security Foundation）开发的高性能开源IDP（Intrusion Detection & Prevention），支持多线程，针对多模式字符串规则和单字符串规则匹配采用Hyperscan进行算法优化。华为提供Suricata在鲲鹏平台的最优适配。</p>
 </td>
 </tr>
-<tr id="row1834363210344"><td class="cellrowborder" valign="top" headers="mcps1.2.4.1.1 "><p id="p949811183519"><a name="p949811183519"></a><a name="p949811183519"></a><a href="https://gitcode.com/boostkit/hyperscan/tree/dev" target="_blank" rel="noopener noreferrer">Hyperscan</a></p>
+<tr id="row1834363210344"><td class="cellrowborder" valign="top" headers="mcps1.2.4.1.1 "><p id="p949811183519"><a name="p949811183519"></a><a name="p949811183519"></a><a href="./docs/hyperscan/README.md" target="_blank" rel="noopener noreferrer">Hyperscan</a></p>
 </td>
 <td class="cellrowborder" valign="top" headers="mcps1.2.4.1.2 "><p id="p164941113356"><a name="p164941113356"></a><a name="p164941113356"></a>Hyperscan是Intel开发并开源的高性能正则表达式匹配库，利用x86向量指令做了极致优化。华为基于鲲鹏平台做了arm指令集适配和优化，并针对实际数据分流业务规则集的弱点做了算法革新（例如短规则旁路混合模型）。</p>
 </td>
