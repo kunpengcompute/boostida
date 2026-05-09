@@ -38,7 +38,7 @@
 <td class="cellrowborder" valign="top" width="70.24702470247026%" headers="mcps1.2.4.1.3 "><p id="p84991173516"><a name="p84991173516"></a><a name="p84991173516"></a>Suricata是OISF（Open Information Security Foundation）开发的高性能开源IDP（Intrusion Detection & Prevention），支持多线程，针对多模式字符串规则和单字符串规则匹配采用Hyperscan进行算法优化。华为提供Suricata在鲲鹏平台的最优适配。</p>
 </td>
 </tr>
-<tr id="row1834363210344"><td class="cellrowborder" valign="top" headers="mcps1.2.4.1.1 "><p id="p949811183519"><a name="p949811183519"></a><a name="p949811183519"></a><a href="./docs/hyperscan/README.md" target="_blank" rel="noopener noreferrer">Hyperscan</a></p>
+<tr id="row1834363210344"><td class="cellrowborder" valign="top" headers="mcps1.2.4.1.1 "><p id="p949811183519"><a name="p949811183519"></a><a name="p949811183519"></a><a href="https://gitcode.com/boostkit/hyperscan" target="_blank" rel="noopener noreferrer">Hyperscan</a></p>
 </td>
 <td class="cellrowborder" valign="top" headers="mcps1.2.4.1.2 "><p id="p164941113356"><a name="p164941113356"></a><a name="p164941113356"></a>Hyperscan是Intel开发并开源的高性能正则表达式匹配库，利用x86向量指令做了极致优化。华为基于鲲鹏平台做了arm指令集适配和优化，并针对实际数据分流业务规则集的弱点做了算法革新（例如短规则旁路混合模型）。</p>
 </td>
